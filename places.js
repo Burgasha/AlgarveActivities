@@ -13,7 +13,10 @@ const CATEGORIES = {
   golf:    { name: "Golf",          colour: "#1c7a5e" },
   trees:   { name: "Treetop parks", colour: "#7a5a1e" },
   bowling: { name: "Bowling",       colour: "#7b3f86" },
-  boat:    { name: "Boat & kayak",  colour: "#22577a" }
+  boat:    { name: "Boat & kayak",  colour: "#22577a" },
+  swim:    { name: "Swim & water sports", colour: "#087e8b" },
+  slides:  { name: "Waterparks",    colour: "#b0366b" },
+  escape:  { name: "Escape rooms",  colour: "#4a4a5e" }
 };
 
 const CHECKED = "December 2026";
@@ -168,5 +171,55 @@ const PLACES = [
     tip: "The sea cave with the hole in its roof. Seen from the water, on a boat or kayak tour.",
     warn: "Access to the cave is regulated. Go with a licensed operator and don't swim in." },
   { id: "piedade", cat: "boat", name: "Ponta da Piedade", town: "Lagos", at: [37.07919, -8.66778],
-    tip: "Golden rock arches and grottoes. Boats and kayaks go from Lagos, and the view from the top is free." }
+    tip: "Golden rock arches and grottoes. Boats and kayaks go from Lagos, and the view from the top is free." },
+
+  // Swimming and water sports
+  { id: "odeleite", cat: "swim", name: "Praia Fluvial de Odeleite", town: "Odeleite, Castro Marim", at: [37.3272, -7.4858], local: true, about: true,
+    address: "Praia Fluvial de Odeleite, Castro Marim, Portugal",
+    tip: "New river beach on the reservoir, with two floating pools, one of them for children. Paddleboarding too, and a bar with a terrace.",
+    when: "Bathing season in 2026: 1 July to 31 August",
+    note: "Lifeguards only in season. Check the dates for 2027.",
+    site: "https://cm-castromarim.pt/site/conteudo/praia-fluvial-de-odeleite" },
+  { id: "pego-fundo", cat: "swim", name: "Praia Fluvial do Pego Fundo", town: "Alcoutim", at: [37.47231, -7.47697],
+    tip: "River beach beside Alcoutim, close to the start of the Via Algarviana. Warm, calm water far from the coast." },
+  { id: "algarve-watersport", cat: "swim", name: "Algarve Watersport", town: "Lagos", at: [37.11640, -8.66841],
+    tip: "Lessons in kitesurf, windsurf, wing foil, wakeboard and paddleboard. Many are held on the flat water of the Alvor lagoon.",
+    site: "https://algarvewatersport.com/en/" },
+  { id: "faro-pool", cat: "swim", name: "Faro municipal pools", town: "Faro", at: [37.02692, -7.92025],
+    tip: "Public swimming pools in the city, for when the sea is too cold.",
+    note: "Ask for the free swimming hours before you go." },
+
+  // Waterparks
+  { id: "slide-splash", cat: "slides", name: "Slide & Splash", town: "Estômbar, Lagoa", at: [37.13964, -8.47505],
+    tip: "Big outdoor park, all about water slides.",
+    when: "Open roughly from spring to early autumn",
+    site: "https://www.slidesplash.com/" },
+  { id: "aquashow", cat: "slides", name: "Aquashow", town: "Quarteira, Loulé", at: [37.09435, -8.07247],
+    tip: "Slides, a wave pool and a roller coaster outdoors, plus a separate indoor water park.",
+    when: "Outdoor park in summer. The indoor park has its own calendar",
+    note: "The indoor park is the one to try in the cooler months. Check its dates first.",
+    site: "https://aquashowpark.com/pt/planeie-a-sua-visita-ao-parque-indoor/", siteName: "Indoor park" },
+  { id: "aqualand", cat: "slides", name: "Aqualand", town: "Alcantarilha, Silves", at: [37.13606, -8.36443],
+    tip: "Outdoor water park with slides, near the A22 motorway.",
+    when: "Closed for the winter, back in 2027",
+    site: "https://www.aqualand.pt/" },
+  { id: "zoomarine", cat: "slides", name: "Zoomarine", town: "Guia, Albufeira", at: [37.12497, -8.31543],
+    tip: "Marine theme park with animal shows, rides and pools. More of a family day out than a slide park.",
+    when: "Its 2026 season ran from March to November",
+    site: "https://www.zoomarine.pt/pt/" },
+
+  // Escape rooms
+  { id: "faro-escape", cat: "escape", name: "Faro Escape Game", town: "Faro", at: [37.01792, -7.93735],
+    tip: "Escape room in the centre of Faro. They also run treasure hunts and detective games around the city.",
+    note: "Book ahead.",
+    site: "https://faroescapegame.com/" },
+  { id: "escape-one", cat: "escape", name: "Escape One Algarve", town: "Praia da Rocha, Portimão", at: [37.12228, -8.53936], about: true,
+    address: "Edifício Pátio da Rocha, Rua das Ânforas, Praia da Rocha, Portimão, Portugal",
+    tip: "Several rooms, from a zombie story to Atlantis, with a version for children.",
+    note: "Book ahead.",
+    site: "https://www.yumping.com/en/escape-rooms/escape-one-algarve--e19763469", siteName: "Info and booking" },
+  { id: "mission-masters", cat: "escape", name: "Mission Masters", town: "Albufeira", at: [37.09027, -8.23529], about: true,
+    address: "Mission Masters, Rua de Dunfermline, Albufeira, Portugal",
+    tip: "Escape rooms for 2 to 6 people, with games such as Museum Heist and Save Yourself.",
+    note: "Book ahead.",
 ];

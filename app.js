@@ -7,7 +7,10 @@ const ICONS = {
   golf:    '<path d="M9 19V3l9 4-9 4M5 20h12"/>',
   trees:   '<path d="M12 21v-7M12 3 5 14h14z"/>',
   bowling: '<circle cx="12" cy="12" r="9"/><path d="M10 7v.01M14 7v.01M12 11v.01"/>',
-  boat:    '<path d="M3 15h18l-3 5H6zM12 15V3l6 9h-6"/>'
+  boat:    '<path d="M3 15h18l-3 5H6zM12 15V3l6 9h-6"/>',
+  swim:    '<circle cx="18" cy="8" r="2"/><path d="M4 13l6-6 6 6M2 19c3 0 3-2 6-2s3 2 6 2 3-2 6-2"/>',
+  slides:  '<path d="M5 21V4h4c0 8 4 11 12 11M5 10h5M5 16h9M17 20h4"/>',
+  escape:  '<circle cx="8" cy="8" r="5"/><path d="M12 12l8 8M17 17l3-3"/>'
 };
 const icon = cat => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICONS[cat]}</svg>`;
 const $ = id => document.getElementById(id);

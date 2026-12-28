@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Things to do in the Algarve on one map: surf, climbing, hiking, golf, treetop parks and more.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Algarve Activities</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Algarve Activities</h1>
+  <div id="filters" role="group" aria-label="Choose activities"></div>
+</header>
+<main>
+  <div id="map" role="region" aria-label="Map of the Algarve"></div>
+  <section id="panel" aria-label="Places">
+    <p id="count" aria-live="polite"></p>
+    <ul id="list"></ul>
+    <p id="foot"></p>
+  </section>
+</main>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="places.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

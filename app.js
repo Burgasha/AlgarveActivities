@@ -88,6 +88,7 @@ function select(id, moveMap) {
   if (moveMap) map.setView(p.at, Math.max(map.getZoom(), 12), { animate: !still });
   const li = document.querySelector(`li[data-id="${id}"]`), panel = $("panel");
   if (!moveMap) panel.scrollTo({ top: li.offsetTop - 8, behavior: still ? "auto" : "smooth" });
+  else li.scrollIntoView({ block: "nearest" });
 }
 
 $("filters").innerHTML = '<button class="all">All</button>' + Object.entries(CATEGORIES).map(([key, c]) =>
@@ -100,6 +101,7 @@ $("filters").addEventListener("click", e => {
   if (open && !visible(PLACES.find(p => p.id === open))) open = null;
   draw();
   fit();
+  $("panel").scrollTop = 0;
 });
 $("list").addEventListener("click", e => {
   const row = e.target.closest(".row");

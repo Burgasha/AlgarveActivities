@@ -221,5 +221,5 @@ const PLACES = [
   { id: "mission-masters", cat: "escape", name: "Mission Masters", town: "Albufeira", at: [37.09027, -8.23529], about: true,
     address: "Mission Masters, Rua de Dunfermline, Albufeira, Portugal",
     tip: "Escape rooms for 2 to 6 people, with games such as Museum Heist and Save Yourself.",
-    note: "Book ahead.",
+    note: "Look them up to book ahead." }
 ];
